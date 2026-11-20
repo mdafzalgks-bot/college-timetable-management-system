@@ -1,0 +1,202 @@
+/* Extra styles for the principal dashboard.
+   Works together with App.css (same blue colour). */
+
+.muted {
+  color: #64748b;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.tabs {
+  margin: 20px 0 10px;
+}
+
+.tab {
+  background: #e2e8f0;
+  color: #1e293b;
+  margin-left: 0;
+}
+
+.tab:hover {
+  background: #cbd5e1;
+}
+
+.tab.active {
+  background: #2563eb;
+  color: white;
+}
+
+.panel {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.panel h3 {
+  margin-top: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.row h3 {
+  margin: 0;
+}
+
+.row select {
+  max-width: 240px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #334155;
+  margin-top: 6px;
+  text-align: left;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  font-size: 14px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0 14px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.chip {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  border-radius: 16px;
+  padding: 4px 6px 4px 12px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chip button {
+  margin: 0;
+  padding: 0 8px;
+  background: transparent;
+  color: #1e3a8a;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.chip button:hover {
+  background: #c7d2fe;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+button.danger:hover {
+  background: #b91c1c;
+}
+
+button.small {
+  padding: 4px 10px;
+  margin: 8px 6px 0 0;
+  font-size: 12px;
+}
+
+.entry {
+  border-left: 4px solid #2563eb;
+  background: #f8fafc;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.entry-time {
+  font-size: 13px;
+  color: #475569;
+}
+
+.entry-title {
+  font-weight: bold;
+  margin: 2px 0;
+}
+
+.type-LAB {
+  border-left-color: #7c3aed;
+}
+.type-LUNCH {
+  border-left-color: #d97706;
+}
+.type-INTERVAL {
+  border-left-color: #94a3b8;
+}
+.type-LIBRARY {
+  border-left-color: #059669;
+}
+.type-SPORTS {
+  border-left-color: #ea580c;
+}
+
+td .entry-line {
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+/* Day check boxes and break times */
+.checks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin: 8px 0 12px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+
+.break-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.break-row .break-name {
+  width: 80px;
+  font-weight: bold;
+}
+
+.break-row input[type="time"] {
+  width: 140px;
+  margin: 0;
+}

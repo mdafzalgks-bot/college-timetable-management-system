@@ -1,0 +1,12 @@
+# Python backend
+backend/.env
+backend/venv/
+__pycache__/
+*.pyc
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+
+# Any .env file anywhere
+.env
