@@ -1,10 +1,8 @@
-# Python / Flask
 __pycache__/
 *.py[cod]
 venv/
 .env
-
-# React / Node
+**/.env
+*.env
 node_modules/
 build/
-.DS_Store
