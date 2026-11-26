@@ -1,89 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
   background: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
 
+/* Login & Register Screen */
 .login-container {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #eff6ff 0%, #e2e8f0 100%);
 }
 
 .login-box {
   background: white;
-  padding: 35px;
-  width: 350px;
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 380px;
+  border-radius: 14px;
+  box-shadow:
+    0 10px 25px -5px rgba(15, 23, 42, 0.1),
+    0 8px 10px -6px rgba(15, 23, 42, 0.05);
+  border: 1px solid #e2e8f0;
 }
 
 .login-box h2 {
   text-align: center;
+  margin: 0 0 20px;
+  color: #0f172a;
+  font-size: 24px;
 }
 
+/* Form Elements */
 input {
   width: 100%;
-  padding: 12px;
-  margin: 10px 0;
-  border: 1px solid #ccc;
-  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 6px 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #0f172a;
+  background: #ffffff;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
 }
 
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Buttons */
 button {
   padding: 10px 18px;
-  margin: 5px;
+  margin: 4px 6px 4px 0;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   background: #2563eb;
   color: white;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
   cursor: pointer;
+  transition:
+    background-color 0.15s,
+    transform 0.1s;
 }
 
 button:hover {
   background: #1d4ed8;
 }
 
+button:active {
+  transform: scale(0.98);
+}
+
 .login-box button {
   width: 100%;
+  margin: 12px 0 8px;
+  padding: 12px;
+  font-size: 15px;
 }
 
 .toggle {
   text-align: center;
   cursor: pointer;
   color: #2563eb;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 14px;
 }
 
+.toggle:hover {
+  text-decoration: underline;
+}
+
+/* Dashboard Container & Topbar */
 .dashboard {
-  padding: 30px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 30px;
 }
 
 .topbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: white;
+  padding: 18px 24px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
 }
 
+.topbar h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #0f172a;
+}
+
+/* Tables */
 table {
   width: 100%;
-  margin-top: 20px;
+  margin-top: 16px;
   border-collapse: collapse;
   background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
 }
 
 th,
 td {
-  padding: 12px;
-  border: 1px solid #ddd;
-  text-align: center;
+  padding: 12px 14px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 14px;
 }
 
 th {
   background: #2563eb;
   color: white;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+tr:hover td {
+  background: #f8fafc;
 }

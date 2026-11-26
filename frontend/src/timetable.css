@@ -1,41 +1,58 @@
-/* Extra styles for the principal dashboard.
-   Works together with App.css (same blue colour). */
+/* Enhanced styles for the principal dashboard, weekly grid, and print layout */
 
 .muted {
   color: #64748b;
-  font-size: 14px;
+  font-size: 13.5px;
   margin: 4px 0;
 }
 
+/* Navigation Tabs */
 .tabs {
-  margin: 20px 0 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 16px;
 }
 
 .tab {
   background: #e2e8f0;
-  color: #1e293b;
-  margin-left: 0;
+  color: #334155;
+  margin: 0;
+  font-weight: 500;
 }
 
 .tab:hover {
   background: #cbd5e1;
+  color: #0f172a;
 }
 
 .tab.active {
   background: #2563eb;
   color: white;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
 }
 
+/* Cards & Panels */
 .panel {
   background: white;
-  border-radius: 10px;
-  padding: 20px;
+  border-radius: 12px;
+  padding: 22px 24px;
   margin-bottom: 20px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+  border: 1px solid #e2e8f0;
+  overflow-x: auto;
 }
 
 .panel h3 {
-  margin-top: 0;
+  margin: 0 0 12px;
+  font-size: 17px;
+  color: #0f172a;
+}
+
+.panel h4 {
+  margin: 16px 0 8px;
+  font-size: 15px;
+  color: #1e293b;
 }
 
 .row {
@@ -50,125 +67,158 @@
 }
 
 .row select {
-  max-width: 240px;
+  max-width: 260px;
 }
 
 label {
   display: block;
-  font-size: 14px;
-  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
   margin-top: 6px;
   text-align: left;
 }
 
 select {
   width: 100%;
-  padding: 12px;
-  margin: 6px 0 10px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 6px 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
   background: white;
   font-size: 14px;
+  font-family: inherit;
+  color: #0f172a;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
 }
 
 .form-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 0 14px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 4px 16px;
 }
 
+/* Subject Chips */
 .chips {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 8px 0 12px;
+  margin: 10px 0 14px;
 }
 
 .chip {
-  background: #e0e7ff;
-  color: #1e3a8a;
-  border-radius: 16px;
-  padding: 4px 6px 4px 12px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  border-radius: 20px;
+  padding: 4px 8px 4px 12px;
   font-size: 13px;
-  display: flex;
+  font-weight: 500;
+  display: inline-flex;
   align-items: center;
   gap: 6px;
 }
 
 .chip button {
   margin: 0;
-  padding: 0 8px;
+  padding: 0 6px;
   background: transparent;
-  color: #1e3a8a;
+  color: #1d4ed8;
   font-size: 16px;
   line-height: 1.4;
+  border-radius: 50%;
 }
 
 .chip button:hover {
-  background: #c7d2fe;
+  background: #dbeafe;
 }
 
+/* Action Buttons */
 button.danger {
-  background: #dc2626;
+  background: #ef4444;
 }
 
 button.danger:hover {
-  background: #b91c1c;
+  background: #dc2626;
 }
 
 button.small {
-  padding: 4px 10px;
+  padding: 5px 10px;
   margin: 8px 6px 0 0;
   font-size: 12px;
+  border-radius: 6px;
 }
 
+/* Timetable Entry Cards */
 .entry {
   border-left: 4px solid #2563eb;
   background: #f8fafc;
-  border-radius: 6px;
-  padding: 10px 14px;
+  border-top: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
   margin-bottom: 10px;
   text-align: left;
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s;
+}
+
+.entry:hover {
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
 }
 
 .entry-time {
-  font-size: 13px;
+  font-size: 12.5px;
+  font-weight: 600;
   color: #475569;
+  letter-spacing: 0.01em;
 }
 
 .entry-title {
-  font-weight: bold;
-  margin: 2px 0;
+  font-weight: 700;
+  font-size: 15px;
+  color: #0f172a;
+  margin: 3px 0;
 }
 
+/* Color-Coded Entry Types */
 .type-LAB {
   border-left-color: #7c3aed;
+  background: #faf5ff;
 }
 .type-LUNCH {
   border-left-color: #d97706;
+  background: #fffbeb;
 }
 .type-INTERVAL {
-  border-left-color: #94a3b8;
+  border-left-color: #64748b;
+  background: #f1f5f9;
 }
 .type-LIBRARY {
   border-left-color: #059669;
+  background: #ecfdf5;
 }
 .type-SPORTS {
   border-left-color: #ea580c;
+  background: #fff7ed;
 }
 
 td .entry-line {
-  margin: 2px 0;
-  font-size: 14px;
+  margin: 3px 0;
+  font-size: 13.5px;
 }
 
-/* Day check boxes and break times */
+/* Day Checkboxes & Break Rows */
 .checks {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 18px;
-  margin: 8px 0 12px;
+  gap: 8px 18px;
+  margin: 8px 0 14px;
 }
 
 .check {
@@ -176,11 +226,17 @@ td .entry-line {
   align-items: center;
   gap: 6px;
   margin: 0;
+  font-weight: 500;
+  color: #334155;
+  cursor: pointer;
 }
 
 input[type="checkbox"] {
-  width: auto;
+  width: 16px;
+  height: 16px;
   margin: 0;
+  accent-color: #2563eb;
+  cursor: pointer;
 }
 
 .break-row {
@@ -188,15 +244,131 @@ input[type="checkbox"] {
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .break-row .break-name {
-  width: 80px;
-  font-weight: bold;
+  width: 85px;
+  font-weight: 600;
+  color: #1e293b;
 }
 
 .break-row input[type="time"] {
   width: 140px;
   margin: 0;
+}
+
+/* Full Week Grid Layout */
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(175px, 1fr));
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.week-col {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 240px;
+}
+
+.week-col-header {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 7px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.week-card {
+  background: white;
+  padding: 9px 11px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* Print / Save PDF Styling */
+@media print {
+  body {
+    background: white;
+  }
+
+  .dashboard {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .topbar,
+  .tabs,
+  .no-print {
+    display: none !important;
+  }
+
+  .panel.print-area {
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .week-grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    overflow: visible;
+  }
+
+  .week-col {
+    border: 1px solid #94a3b8;
+    break-inside: avoid;
+  }
+
+  .week-col-header {
+    background: #1e293b !important;
+    color: white !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard {
+    padding: 14px;
+  }
+  .panel {
+    padding: 16px;
+  }
+}
+/* Dashboard Summary Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.stat-num {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 4px;
+  font-weight: 500;
 }
